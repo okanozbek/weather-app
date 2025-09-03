@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+:root {
+  font-family: "Comfortaa", sans-serif;
+    line-height: 1.5;
+  font-weight: 400;
+  font-style: normal;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #181f1f;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #181f1f;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.wx-card {
+  @apply bg-[#202825] rounded-4xl  p-3 xl:p-6 flex flex-col gap-2 xl:gap-3 border border-[#525657] shadow-lg;
+}
+
+.wx-card-daily {
+  @apply bg-[#202825] rounded-4xl  p-3 xl:p-6 flex flex-col border border-[#525657] shadow-lg;
+}
+
+.wx-card.error {
+  @apply border-red-900 border-8 bg-red-500 font-extrabold shadow-md shadow-red-400;
+}
+
+.wx-head {
+  @apply text-base xl:text-2xl font-medium tracking-wide text-[#d08127] mt-3;
+}
+
+.wx-head-small {
+  @apply text-sm tracking-wide text-[#d08127]/85;
+}
+
+.wx-row {
+  @apply flex gap-4;
+}
+.wx-kv {
+  @apply flex gap-3 rounded-2xl;
+}
+.wx-label {
+  @apply text-base xl:text-xl font-light tracking-wider text-white/40;
+}
+.wx-value {
+  @apply font-semibold xl:leading-14;
+}
