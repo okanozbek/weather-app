@@ -9,7 +9,7 @@ function App() {
       <div className='container mx-auto'>
         <City />
         <Weather />
-      <ToastContainer/>
+        <ToastContainer />
       </div>
     </>
   );
