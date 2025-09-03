@@ -1,7 +1,7 @@
 import { useSelector } from 'react-redux';
 import LocateButton from '../../components/LocateButton';
 import LocationInfo from '../../components/LocationInfo';
-import SearchBar from '../../components/searchBar';
+import SearchBar from '../../components/SearchBar';
 import WeatherHero from '../../components/WeatherHero';
 
 const City = () => {
